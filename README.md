@@ -20,7 +20,6 @@ psycopg2 — отличный драйвер, но «голый» он оста�
 ## Быстрый старт
 
 ```python
-from pgkit import ConnectionPool, Database, DatabaseConfig, Repository
 
 config = DatabaseConfig.from_env()  # или from_dsn("postgresql://...")
 with ConnectionPool(config) as pool:
